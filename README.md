@@ -13,6 +13,15 @@
 
 I build full-stack products with Next.js, Node.js and PostgreSQL, backed by Oracle Cloud Infrastructure and AWS certifications. My 2026 PFA delivered a bilingual (French/Arabic) case-tracking platform for the Province of Sidi Kacem, secured with PostgreSQL Row Level Security.
 
+## Selected work
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Suivi de dossiers, Province de Sidi Kacem](https://www.aymanefakihi.com/projects/suivi-dossiers-sidi-kacem) | Tracks administrative files for agents and citizens (code is private) | Next.js, Supabase, PostgreSQL |
+| [ExamBuilder](https://github.com/AYMANEFAKIHI/Exam-Builder) | Exam editor for teachers with an AI assistant, in three languages | React, Express, MySQL |
+| [InternIQ](https://www.aymanefakihi.com/projects/interniq) | Finds internships and scores them against a CV (code is private) | React, Supabase, Groq |
+| [RAG Track](https://github.com/AYMANEFAKIHI/rag-track) | Three AI assistants that run on your computer and cite their sources | Python, Qdrant, React |
+
 ## Stack
 
 Next.js, React, TypeScript, Node.js, PostgreSQL, Tailwind CSS, Docker, OCI, AWS, RAG and AI-powered applications
